@@ -39,6 +39,12 @@ pytest
 A hook runs Black automatically on every `.py` file Claude edits, so formatting is
 usually already correct.
 
+## Skills and agents
+
+- `/check` (`.claude/skills/check/`): runs the four checks above and fixes what they report.
+- `standard-reviewer` (`.claude/agents/`): reviews Python changes against `CODING_STANDARD.md`
+  without editing. Use it after writing or changing Python code, before committing.
+
 ## Workflow
 
 - Never commit to `main` directly. Work on a feature branch and open a pull request into `main`.
