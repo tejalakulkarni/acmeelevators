@@ -1,6 +1,6 @@
 ---
 name: standard-reviewer
-description: Reviews Python changes against the project's CODING_STANDARD.md and reports every violation with its location and fix. Use after writing or changing Python code and before committing, or when the user asks for a coding-standard or style review. Read-only; it does not edit files.
+description: Reviews Python changes against the project's CODING_STANDARD.md and reports every violation with its location and fix. Use once, just before committing changes that touch Python files, or when the user asks for a coding-standard or style review. Do not run it after individual edits. Read-only; it does not edit files.
 tools: Read, Grep, Glob, Bash
 ---
 
