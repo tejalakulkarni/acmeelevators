@@ -38,3 +38,6 @@ On "2. Generate Scenarios using AI" above:
 - Generate a scenario when request is made, the elevator passes in front of you but does not stop
 
 
+- ADD FOR LATER :Lasting Overload scenario
+- ADD FOR LATER: mistaken destination registration in car (like wanting to go to floor 6 from 4 but pressed 2 by mistake)
+
