@@ -27,3 +27,10 @@ If there is a door command one of open or close, then there must not be any moto
 Before door command of open or close is issued, motor command must be stop.
 
 SDLC - Abstract problem + Scenarios -> FSpec -> DSpec
+
+////
+On "2. Generate Scenarios using AI" above:
+- Generate the worst-case scenario for when a person needfs to spend mazimum time on the elevator
+- Generate the scenario when the elavtor takes the longest time to arrive at a hall after a request
+- Generate a scenario when the elevator enters service mode without explicitly being told to do so. This should not be possible.
+- Generate 2 scenarios when a request is made but the elevator never arrives
