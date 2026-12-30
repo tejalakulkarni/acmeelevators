@@ -1,0 +1,26 @@
+We are to design a FSM for operating one single elevator to a maximum of (N=8) floors. 
+We will use python simpy library for simulations that are clock based.
+
+I want the implementation to be extendible in nature. I want to get following properties in implementation so that I can maintain and ship this to several customers for years
+1. Explanability in the deisng and implementation
+2. Solid testing framework
+3. Solid simulation framework
+4. Ability to explain the engineering design and implementation
+5. Ability to convince a human that the design is working flawlessly
+6. Ability to add regression tests
+
+Out of scope for now:
+1. Ability to translate FSM into RTL language like Verilog
+
+Input parameters that I want to be considered
+1. current_floor : Integer that represents which floor the elevator is on at the moment when stationary. When not stationary, the last floor where it was.
+2. up_hall_calls : Array of numbers that indicates from what all floors, there is a call for the elevator registered for going upwards
+3. down_hall_calls : Array of numbers that indicates from what all floors, there is a call for the elevator registered for going downwards
+4. registered_car_calls : Array of numbers that indicates current destinations (floor numbers) that elevator is commited to serve
+5. door_state : One of opening, closing, open, closed, error
+6. global_state : moving_up, moving_down, stationary, error
+7. elevator_speed_ms_s : pace of elevator in meters per second
+8. height_per_floor : Constant Integer. The height of every floor as per the building's design plan
+9. capacity_of_elevator : How many total kilogram of weight can the elevator carry. We will assume that this is a constant determined at the time of manufacture of the elevator.
+10. current_load : How many kilogram of load the elevator is carrying right now. This is dynamic and a sensor will read it. 
+
