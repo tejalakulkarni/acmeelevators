@@ -41,3 +41,22 @@ On "2. Generate Scenarios using AI" above:
 - ADD FOR LATER :Lasting Overload scenario
 - ADD FOR LATER: mistaken destination registration in car (like wanting to go to floor 6 from 4 but pressed 2 by mistake)
 
+
+
+
+Agents: 
+1. Agent to run all tests (relevant tests) when code is committed
+2. Agent to run all simulations before the code is pushed to remote
+3. Agent to determine if a updating of functional spec or design document is necessary and carrying it out
+4. Agent to validate all simulation results 
+5. Agent to generate a summary of results of simulations, determine which ones to debug
+6. Agent to root cause unexpected behavior in simulation
+
+
+What is simulation? What are inputs to simulation? What are outputs? How do the monitors work?
+Should we create mock start state?
+How is monitor going to get implemented?
+
+-------
+Testbed : Develop using AI. Look for compliances
+Input FSM
